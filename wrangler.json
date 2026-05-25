@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "hermes01",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "08d8c820-5248-4644-b840-6ed0edff5fb9",
+			"database_name": "hermes_db01"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
